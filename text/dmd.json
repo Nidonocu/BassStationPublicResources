@@ -10,13 +10,12 @@
 		]
 	},
 	"event": {
-		"top": "Happy Halloween from the",
-		"bottom": "Bass Station!",
+		"top": "Echoes from the Station",
+		"bottom": "Birthday Takeover!",
 		"displayOnPlatformAfterMinutes": 10,
 		"ticker": [
-			"Regardless of what he claims, one of our resident undead owners is currently undergoing raised levels of ectoplasm. We urge all visitors to watch their step.",
-			"Passengers are also advised to not lick the blue goo.",
-			"... We said do NOT lick the goo. Do NOT! Stop it!"
+			"Welcome to this Bass Station takeover event for Bober's Birthday!",
+			"Presented by ROTR-Records! Visit them at soundcloud.com/rotr-records"
 		]
 	},
 	"info": {
@@ -26,64 +25,55 @@
 		"pageDisplayTime": 0
 	},
 	"schedule": {
-		"displayStartTime": 1793403900,
+		"displayStartTime": 1796435100,
 		"performers": [
 			{
-				"name": "Echos from the Past",
-				"startTime": 1793404800,
+				"name": "Ollitronix",
+				"startTime": 1796436000,
                 "delayMins": 0,
 				"genre": "N/A",
-				"ticker": [
-					"'pans, pots and metal barrels'",
-					"Listen to more from Echos from the Past at soundcloud.com/rotr-records"
-				]
+				"ticker": []
 			},
 			{
-				"name": "Aves",
-				"startTime": 1793410200,
+				"name": "LVMI",
+				"startTime": 1796439600,
                 "delayMins": 0,
 				"genre": "N/A",
-				"ticker": [
-					"'I'm back bitches'",
-					"Follow Aves @dj-aves.bsky.social"
-				]
+				"ticker": []
 			},
 			{
 				"name": "RVDIUS",
-				"startTime": 1793415600,
+				"startTime": 1796443200,
                 "delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"'May the Wubz be with you'",
 					"Listen to more from RVDIUS at soundcloud.com/rvdius_dubz"
 				]
 			},
 			{
-				"name": "Solstice",
-				"startTime": 1793421000,
+				"name": "V[AI]RUS",
+				"startTime": 1796446800,
                 "delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"Our ~terminal~ DJ of the night is now approaching...",
-					"'Bustin' makes me feel good!'",
-					"Follow Solstice at twitch.tv/solsticesonata"
+					"Our last DJ of the event is now at Platform 2!",
+					"Follow V[AI]RUS on Bluesky @vairus.bsky.social"
 				]
 			},
 			{
 				"name": "**TERMINATES HERE**",
-				"startTime": 1793426400,
+				"startTime": 1796450400,
 				"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"This night terminates here.",
+					"This party terminates here.",
 					"Good night out there, whatever you are~!"
 				]
 			}
 		],
-		"closeTime": 1793427000,
+		"closeTime": 1796451000,
 		"ticker": [
-			"Join the Bass Station group! https://vrc.group/BASS.2844",
-			"Due to high levels of spooky, some DJs might be late~"
+			"Welcome to this Bass Station takeover event for Bober's Birthday!"
 		]
 	}
 }
