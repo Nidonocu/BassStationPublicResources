@@ -50,8 +50,8 @@
 				]
 			},
 			{
-				"name": "Swolf - Delayed",
-				"startTime": 1797723000,
+				"name": "Swolf",
+				"startTime": 1797723757,
                 "delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
@@ -61,7 +61,7 @@
 			},
 			{
 				"name": "**TERMINATES HERE**",
-				"startTime": 1797726600,
+				"startTime": 1797727320,
 				"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
@@ -70,7 +70,7 @@
 				]
 			}
 		],
-		"closeTime": 1797727200,
+		"closeTime": 1797728100,
 		"ticker": [
 			"Snug is somehow really bad at karaoke (by which I mean he can sing really well <3)"
 		]
