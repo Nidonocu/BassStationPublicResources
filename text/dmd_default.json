@@ -1,0 +1,75 @@
+{
+	"welcome": {
+		"top": "Created by creatures, we're",
+		"bottom": "The Bass Station",
+		"displayOnPlatformAfterMinutes": 10,
+		"ticker": [
+			"We're saying NO to unfiltered AI slop filling up VRChat!",
+			"Join the No AI Group (NOAI.3843) or click the button on the information sign at the Entrance!",
+			"We have live DJs every other Friday, you can join our own Group too! (BASS.2844 or click the button on the panel downstairs!)"
+		]
+	},
+	"event": {
+		"top": "Incoming crimbas at",
+		"bottom": "The Bass Station",
+		"displayOnPlatformAfterMinutes": 10,
+		"ticker": [
+			"Due to cold weather (probably), we are running a reduced service with three DJs this evening!"
+		]
+	},
+	"info": {
+		"pages": [
+			"Initial"
+		],
+		"pageDisplayTime": 0
+	},
+	"schedule": {
+		"displayStartTime": 1797041700,
+		"performers": [
+			{
+				"name": "RVDIUS",
+				"startTime": 1797042600,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"'Schranz time'",
+					"Listen to more from RVDIUS at soundcloud.com/rvdius_dubz"
+				]
+			},
+			{
+				"name": "_pegasys",
+				"startTime": 1797048000,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"'u know how we do it'",
+					"Follow _pegasys for their music and more at linktr.ee/djpegasys"
+				]
+			},
+			{
+				"name": "Japhet",
+				"startTime": 1797053400,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"'Remember to be the change you want to see'",
+					"Follow Japhet at Bluesky @japhetbeans.bsky.social"
+				]
+			},
+			{
+				"name": "**TERMINATES HERE**",
+				"startTime": 1797058800,
+				"delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"This party terminates here.",
+					"Good night out there, whatever you are~!"
+				]
+			}
+		],
+		"closeTime": 1797059400,
+		"ticker": [
+			"Come in from the cold for some warming tunes~!"
+		]
+	}
+}

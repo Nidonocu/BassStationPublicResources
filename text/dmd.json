@@ -1,20 +1,22 @@
 {
 	"welcome": {
-		"top": "Created by creatures, we're",
-		"bottom": "The Bass Station",
+		"top": "Merry Christmas from",
+		"bottom": "The Bass Station!",
 		"displayOnPlatformAfterMinutes": 10,
 		"ticker": [
-			"We're saying NO to unfiltered AI slop filling up VRChat!",
-			"Join the No AI Group (NOAI.3843) or click the button on the information sign at the Entrance!",
+			"Wishing you all good festive times and a happy new year!",
+			"We're created by creatures! Join the No AI Group (NOAI.3843) or click the button on the information sign at the Entrance!",
 			"We have live DJs every other Friday, you can join our own Group too! (BASS.2844 or click the button on the panel downstairs!)"
 		]
 	},
 	"event": {
-		"top": "Incoming crimbas at",
-		"bottom": "The Bass Station",
+		"top": "Happy Birthday to",
+		"bottom": "Snug!",
 		"displayOnPlatformAfterMinutes": 10,
 		"ticker": [
-			"Due to cold weather (probably), we are running a reduced service with three DJs this evening!"
+			"Thank you all for attending this festive birthday event!",
+			"Please enjoy our complimentary Reece's Pieces. We don't know who Reece is, but his sacrifice for our taste buds will not be forgotten.",
+			"For those with a peanut allergy, please feel free to just use them as projectiles if the DJ plays a meme song."
 		]
 	},
 	"info": {
@@ -24,52 +26,43 @@
 		"pageDisplayTime": 0
 	},
 	"schedule": {
-		"displayStartTime": 1797041700,
+		"displayStartTime": 1797713700,
 		"performers": [
 			{
-				"name": "RVDIUS",
-				"startTime": 1797042600,
+				"name": "Yunas",
+				"startTime": 1797714000,
                 "delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"'Schranz time'",
-					"Listen to more from RVDIUS at soundcloud.com/rvdius_dubz"
+					"'Hi Bass Station I'm a timetable board'",
+					"Follow Yunas on Bluesky @yunas.bsky.social"
 				]
 			},
 			{
-				"name": "_pegasys",
-				"startTime": 1797048000,
-                "delayMins": 0,
+				"name": "SterlingGryph",
+				"startTime": 1797717600,
+                        	"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"'u know how we do it'",
-					"Follow _pegasys for their music and more at linktr.ee/djpegasys"
-				]
-			},
-			{
-				"name": "Japhet",
-				"startTime": 1797053400,
-                "delayMins": 0,
-				"genre": "N/A",
-				"ticker": [
-					"'Remember to be the change you want to see'",
-					"Follow Japhet at Bluesky @japhetbeans.bsky.social"
+					"Final DJ of the night is now boarding!",
+					"'Hold on, I'm going to do something really stupid...'",
+					"You can follow Sterling at sterlinggryph.com"
 				]
 			},
 			{
 				"name": "**TERMINATES HERE**",
-				"startTime": 1797058800,
+				"startTime": 1797721200,
 				"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"This party terminates here.",
-					"Good night out there, whatever you are~!"
+					"This party terminates here!",
+					"Thank you all for coming!"
 				]
 			}
 		],
-		"closeTime": 1797059400,
+		"closeTime": 1797721800,
 		"ticker": [
-			"Come in from the cold for some warming tunes~!"
+			"Snug is somehow really bad at karaoke (by which I mean he can sing really well <3)"
 		]
 	}
 }
