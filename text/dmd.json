@@ -50,8 +50,18 @@
 				]
 			},
 			{
-				"name": "**TERMINATES HERE**",
+				"name": "Swolf",
 				"startTime": 1797722100,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"'Yes you can call him Daddy Swolf'",
+					"Follow Swolf on Bluesky @djswolfuk.bsky.social"
+				]
+			},
+			{
+				"name": "**TERMINATES HERE**",
+				"startTime": 1797725700,
 				"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
@@ -60,7 +70,7 @@
 				]
 			}
 		],
-		"closeTime": 1797722700,
+		"closeTime": 1797726300,
 		"ticker": [
 			"Snug is somehow really bad at karaoke (by which I mean he can sing really well <3)"
 		]
