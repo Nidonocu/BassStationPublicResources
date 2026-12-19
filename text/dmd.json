@@ -30,7 +30,7 @@
 		"performers": [
 			{
 				"name": "Yunas",
-				"startTime": 1797714000,
+				"startTime": 1797714900,
                 "delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
@@ -40,7 +40,7 @@
 			},
 			{
 				"name": "SterlingGryph",
-				"startTime": 1797717600,
+				"startTime": 1797718500,
                         	"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
@@ -51,7 +51,7 @@
 			},
 			{
 				"name": "**TERMINATES HERE**",
-				"startTime": 1797721200,
+				"startTime": 1797722100,
 				"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
@@ -60,7 +60,7 @@
 				]
 			}
 		],
-		"closeTime": 1797721800,
+		"closeTime": 1797722700,
 		"ticker": [
 			"Snug is somehow really bad at karaoke (by which I mean he can sing really well <3)"
 		]
