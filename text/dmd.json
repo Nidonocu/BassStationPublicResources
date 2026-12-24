@@ -10,13 +10,13 @@
 		]
 	},
 	"event": {
-		"top": "Happy Birthday to",
-		"bottom": "Snug!",
+		"top": "Welcome! Let's...",
+		"bottom": "Open Deck the Halls!",
 		"displayOnPlatformAfterMinutes": 10,
 		"ticker": [
-			"Thank you all for attending this festive birthday event!",
-			"Please enjoy our complimentary Reece's Pieces. We don't know who Reece is, but his sacrifice for our taste buds will not be forgotten.",
-			"For those with a peanut allergy, please feel free to just use them as projectiles if the DJ plays a meme song."
+			"Merry Christmas and a Happy New Year from everyone at the Bass Station!",
+			"We're having a Open Deck Night! Sets are currently planned for 1 hour long! Speak to Staff if you are interested in a slot!",
+			"Please enjoy our complimentary Reece's Pieces. We don't know who Reece is, but his sacrifice for our taste buds will not be forgotten."
 		]
 	},
 	"info": {
@@ -26,53 +26,88 @@
 		"pageDisplayTime": 0
 	},
 	"schedule": {
-		"displayStartTime": 1797713700,
+		"displayStartTime": 1798331100,
 		"performers": [
 			{
-				"name": "Yunas",
-				"startTime": 1797714900,
+				"name": "Sign Ups Open!",
+				"startTime": 1798331400,
                 "delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"'Hi Bass Station I'm a timetable board'",
-					"Follow Yunas on Bluesky @yunas.bsky.social"
+					"We are preparing tonight's schedule! Speak to staff if you'd like to play!",
+					"We are preparing tonight's schedule! Speak to staff if you'd like to play!"
 				]
 			},
 			{
-				"name": "SterlingGryph",
-				"startTime": 1797718500,
+				"name": "???",
+				"startTime": 1798333200,
                         	"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"Final DJ of the night is now boarding!",
-					"'Hold on, I'm going to do something really stupid...'",
-					"You can follow Sterling at sterlinggryph.com"
+					"1AM - GMT"
 				]
 			},
 			{
-				"name": "Swolf",
-				"startTime": 1797723757,
+				"name": "???",
+				"startTime": 1798336800,
                 "delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"'Yes you can call him Daddy Swolf'",
-					"Follow Swolf on Bluesky @djswolfuk.bsky.social"
+					"2AM - GMT"
 				]
 			},
 			{
+				"name": "???",
+				"startTime": 1798340400,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"3AM - GMT"
+				]
+			},
+			{
+				"name": "???",
+				"startTime": 1798344000,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"4AM - GMT"
+				]
+			},
+			{
+				"name": "???",
+				"startTime": 1798347600,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"5AM - GMT"
+				]
+			},
+			{
+				"name": "???",
+				"startTime": 1798351200,
+                "delayMins": 0,
+				"genre": "N/A",
+				"ticker": [
+					"6AM - GMT"
+				]
+			},			
+			{
 				"name": "**TERMINATES HERE**",
-				"startTime": 1797727320,
+				"startTime": 1798354800,
 				"delayMins": 0,
 				"genre": "N/A",
 				"ticker": [
-					"This party terminates here!",
-					"Thank you all for coming!"
+					"This Christmas event terminates here!",
+					"See you all in the New Year!"
 				]
 			}
 		],
-		"closeTime": 1797728100,
+		"closeTime": 1798355400,
 		"ticker": [
-			"Snug is somehow really bad at karaoke (by which I mean he can sing really well <3)"
+			"Tonight's event is in our secondary room, The Third Rail! If you're lost, respawn and head inside from there!",
+			"We're having a Open Deck Night! Sets are currently planned for 1 hour long! Speak to Staff if you are interested in a slot!",
+			"Merry Christmas and a Happy New Year from everyone at the Bass Station!"
 		]
 	}
 }
